@@ -1,1 +1,1 @@
-# Luxary-car-purchase-model-
+# Luxury-car-purchase-model-
